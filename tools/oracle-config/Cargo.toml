@@ -24,5 +24,4 @@ stellar-strkey = "0.0.16"
 # same library the `stellar` CLI uses to turn a JSON argument into XDR.
 polaris-interface = { path = "../../interface" }
 soroban-spec = "26.1.1"
-# 26.x needs rustc >= 1.92; rust-toolchain.toml pins 1.91.
-soroban-spec-tools = "25"
+soroban-spec-tools = "26"
